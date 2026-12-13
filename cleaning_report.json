@@ -1,0 +1,127 @@
+{
+  "customers": {
+    "raw_rows": 3600,
+    "clean_rows": 3600,
+    "exact_duplicates_removed": 0,
+    "duplicate_customer_ids_removed": 0,
+    "null_counts": {
+      "customer_id": 0,
+      "signup_date": 0,
+      "state": 0,
+      "acquisition_channel": 0
+    },
+    "unique_states": 35,
+    "unique_channels": 6,
+    "signup_date_min": "2023-06-05",
+    "signup_date_max": "2025-12-19"
+  },
+  "products": {
+    "raw_rows": 90,
+    "clean_rows": 90,
+    "duplicates_removed": 0,
+    "category_whitespace_issues_fixed": 9,
+    "raw_category_variants_count": 24,
+    "raw_category_variants": [
+      " Bedding",
+      " Kitchen",
+      " Outdoor",
+      "BEDDING",
+      "Bath",
+      "Bedding",
+      "Decor",
+      "FURNITURE",
+      "Furniture",
+      "Furniture ",
+      "KITCHEN",
+      "Kitchen",
+      "Kitchen ",
+      "LIGHTING",
+      "Lighting",
+      "OUTDOOR",
+      "Outdoor",
+      "Storage",
+      "Storage ",
+      "bath",
+      "bedding",
+      "decor",
+      "furniture",
+      "kitchen"
+    ],
+    "clean_categories_count": 8,
+    "clean_categories": [
+      "Bath",
+      "Bedding",
+      "Decor",
+      "Furniture",
+      "Kitchen",
+      "Lighting",
+      "Outdoor",
+      "Storage"
+    ],
+    "null_counts": {
+      "product_id": 0,
+      "product_name": 0,
+      "category": 0,
+      "list_price": 0,
+      "unit_cost": 0
+    }
+  },
+  "orders": {
+    "raw_rows": 9245,
+    "clean_rows": 9207,
+    "exact_duplicates_removed": 38,
+    "duplicate_order_ids_removed": 0,
+    "missing_discount_codes_standardized_to_NONE": 7834,
+    "orphan_customer_records": 0,
+    "status_distribution": {
+      "completed": 8456,
+      "returned": 407,
+      "canceled": 344
+    },
+    "payment_method_distribution": {
+      "credit_card": 5310,
+      "paypal": 1955,
+      "apple_pay": 1413,
+      "gift_card": 529
+    },
+    "discount_code_distribution": {
+      "NONE": 7802,
+      "HOLIDAY20": 778,
+      "WELCOME10": 389,
+      "SPRING15": 238
+    },
+    "order_date_min": "2024-01-01 09:24:45",
+    "order_date_max": "2025-12-31 23:23:29",
+    "null_counts": {
+      "order_id": 0,
+      "customer_id": 0,
+      "order_date": 0,
+      "status": 0,
+      "payment_method": 0,
+      "discount_code": 0,
+      "shipping_fee": 0,
+      "has_discount": 0
+    }
+  },
+  "order_items": {
+    "raw_rows": 15608,
+    "clean_rows": 15608,
+    "exact_duplicates_removed": 0,
+    "missing_unit_price_imputed": 199,
+    "orphan_orders": 0,
+    "orphan_products": 0,
+    "null_counts": {
+      "order_id": 0,
+      "product_id": 0,
+      "quantity": 0,
+      "unit_price": 0,
+      "discount_amount": 0,
+      "gross_revenue": 0,
+      "net_revenue": 0,
+      "unit_price_imputed": 0
+    },
+    "total_gross_revenue_all_statuses": 2124801.96,
+    "total_discount_amount_all_statuses": 49968.88,
+    "total_net_revenue_all_statuses": 2074833.08
+  }
+}
